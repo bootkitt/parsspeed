@@ -1,0 +1,199 @@
+{
+  "app": {
+    "title": "ParsSpeed - İnternet Hız Testi",
+    "logo": "ParsSpeed"
+  },
+  "header": {
+    "ip": "IP",
+    "isp": "İSS",
+    "location": "KONUM",
+    "server": "SUNUCU",
+    "show": "Göster",
+    "hide": "Gizle",
+    "retest": "Tekrar Ölç"
+  },
+  "start": {
+    "title": "İnternet Hızını Ölç",
+    "subtitle": "Bağlantı hızınızı ve kalitesini test edin",
+    "button": "Başlat",
+    "testing": "Test..."
+  },
+  "status": {
+    "starting": "Test başlıyor...",
+    "ping": "Gecikme ölçülüyor...",
+    "downloadSingle": "Tek bağlantı ile indirme hızı ölçülüyor...",
+    "downloadMulti": "Çoklu bağlantı ile indirme hızı ölçülüyor...",
+    "upload": "Yükleme hızı ölçülüyor...",
+    "jitter": "Ping dalgalanması ölçülüyor...",
+    "bufferbloat": "Bufferbloat testi yapılıyor (bu biraz zaman alabilir)...",
+    "dns": "DNS çözümleme hızı ölçülüyor...",
+    "evaluating": "Kullanım senaryoları değerlendiriliyor...",
+    "complete": "✅ Test tamamlandı!",
+    "error": "❌ Hata"
+  },
+  "results": {
+    "download": "İNDİRME",
+    "upload": "YÜKLEME",
+    "ping": "PİNG",
+    "jitter": "JİTTER",
+    "bufferbloat": "BUFFERBLOAT",
+    "dns": "DNS",
+    "mbps": "Mbps",
+    "ms": "ms",
+    "single": "Tek",
+    "grade": "Not",
+    "error": "Hata"
+  },
+  "share": {
+    "button": "Hız Testini Paylaş",
+    "copied": "✓ Kopyalandı!",
+    "date": "tarihli test sonucu",
+    "newTest": "🚀 Kendi Hızını Test Et"
+  },
+  "scenarios": {
+    "title": "Kullanım Uygunluğu",
+    "gaming": "Online Oyun",
+    "streaming": "Canlı Yayın",
+    "general": "Genel Kullanım",
+    "suitable": "UYGUN",
+    "notSuitable": "UYGUN DEĞİL",
+    "success": "Bu kullanım için bağlantınız yeterli! Sorunsuz bir deneyim yaşayabilirsiniz.",
+    "helpButton": "Çözüm Önerileri"
+  },
+  "issues": {
+    "pingHigh": "Gecikme yüksek",
+    "jitterHigh": "Ping dalgalanması var",
+    "bufferbloatHigh": "Yük altında gecikme artıyor",
+    "uploadLow": "Yükleme hızı düşük",
+    "downloadLow": "İndirme hızı düşük"
+  },
+  "solutions": {
+    "pingHigh": {
+      "title": "Yüksek Gecikme (Ping) Sorunu",
+      "items": [
+        {
+          "title": "Wi-Fi Yerine Kablolu Bağlantı Kullanın",
+          "description": "Wi-Fi sinyali gecikmeyi artırabilir. Ethernet kablosu kullanarak daha stabil ve düşük ping alabilirsiniz."
+        },
+        {
+          "title": "Modem/Router'ı Yeniden Başlatın",
+          "description": "Modem ve router'ınızı kapatıp 30 saniye bekleyip tekrar açın. Bu basit işlem genellikle ping sorunlarını çözer."
+        },
+        {
+          "title": "DNS Sunucularını Değiştirin",
+          "description": "Varsayılan DNS sunucuları yerine Cloudflare (1.1.1.1) veya Google DNS (8.8.8.8) kullanın."
+        },
+        {
+          "title": "Arka Planda Çalışan Uygulamaları Kapatın",
+          "description": "Torrent, cloud sync veya büyük dosya indirmeleri ping'i yükseltebilir. Bunları kapatın."
+        },
+        {
+          "title": "Oyun Sunucusuna Yakın Sunucu Seçin",
+          "description": "Oyun oynarken size en yakın sunucuyu seçin. Avrupa'da oynuyorsanız Avrupa sunucusunu tercih edin."
+        }
+      ]
+    },
+    "jitterHigh": {
+      "title": "Ping Dalgalanması (Jitter) Sorunu",
+      "items": [
+        {
+          "title": "Ağ Trafiğini Optimize Edin",
+          "description": "Aynı anda çok fazla cihaz internet kullanıyorsa, QoS (Quality of Service) ayarlarını router'ınızda aktif edin."
+        },
+        {
+          "title": "Wi-Fi Kanalını Değiştirin",
+          "description": "Komşularınızla aynı Wi-Fi kanalını kullanıyorsanız çakışma olabilir. Router ayarlarından farklı bir kanal seçin."
+        },
+        {
+          "title": "Router Firmware'ini Güncelleyin",
+          "description": "Eski firmware'ler performans sorunlarına yol açabilir. Router üreticisinin sitesinden en son sürümü indirin."
+        },
+        {
+          "title": "Cihazları Router'a Yaklaştırın",
+          "description": "Wi-Fi sinyal gücü düşükse ping dalgalanması olur. Cihazınızı router'a yaklaştırın veya Wi-Fi extender kullanın."
+        }
+      ]
+    },
+    "bufferbloatHigh": {
+      "title": "Bufferbloat (Yük Altında Gecikme) Sorunu",
+      "items": [
+        {
+          "title": "SQM (Smart Queue Management) Aktif Edin",
+          "description": "OpenWrt veya benzeri router firmware'lerinde SQM özelliğini aktif edin. Bu bufferbloat'u önemli ölçüde azaltır."
+        },
+        {
+          "title": "Bant Genişliği Sınırlaması Yapın",
+          "description": "Router ayarlarında bant genişliği sınırlaması (bandwidth limiting) yaparak bufferbloat'u kontrol altına alın."
+        },
+        {
+          "title": "Router Donanımını Güncelleyin",
+          "description": "Eski router'lar yüksek hızlarda bufferbloat yaratabilir. Modern, güçlü bir router yatırımı düşünün."
+        },
+        {
+          "title": "Farklı Port Kullanın",
+          "description": "Router'ın farklı bir LAN portunu deneyin. Bazen portlar arasında performans farkı olabilir."
+        }
+      ]
+    },
+    "uploadLow": {
+      "title": "Düşük Yükleme Hızı Sorunu",
+      "items": [
+        {
+          "title": "Upload Hızınızı Kontrol Edin",
+          "description": "İnternet paketinizin upload hızı download'dan genellikle daha düşüktür. Paketinizin upload limitini kontrol edin."
+        },
+        {
+          "title": "Arka Planda Yükleme Yapan Uygulamaları Kapatın",
+          "description": "Cloud backup, fotoğraf senkronizasyonu gibi uygulamalar upload bant genişliğini tüketir."
+        },
+        {
+          "title": "Router QoS Ayarlarını Yapın",
+          "description": "Router'ınızda QoS ayarlarından upload trafiğine öncelik verin."
+        },
+        {
+          "title": "Farklı DNS Sunucusu Deneyin",
+          "description": "Bazen DNS sorunları upload hızını etkileyebilir. Cloudflare veya Google DNS deneyin."
+        }
+      ]
+    },
+    "downloadLow": {
+      "title": "Düşük İndirme Hızı Sorunu",
+      "items": [
+        {
+          "title": "Paket Hızınızı Kontrol Edin",
+          "description": "Ödediğiniz paketin hız limitini kontrol edin. ISP'niz size taahhüt ettiği hızı veriyor mu?"
+        },
+        {
+          "title": "Modem/Router'ı Yeniden Başlatın",
+          "description": "Uzun süre açık kalan modem/router performans kaybına yol açabilir. Düzenli olarak yeniden başlatın."
+        },
+        {
+          "title": "Kablolu Bağlantı Kullanın",
+          "description": "Wi-Fi yerine Ethernet kablosu kullanarak maksimum hızı alabilirsiniz."
+        },
+        {
+          "title": "Yoğun Saatleri Bekleyin",
+          "description": "Akşam saatlerinde internet kullanımı yoğun olduğu için hız düşebilir. Farklı saatlerde test edin."
+        },
+        {
+          "title": "Virüs/Tarama Yazılımlarını Kontrol Edin",
+          "description": "Arka planda çalışan antivirüs veya tarama yazılımları internet hızını yavaşlatabilir."
+        }
+      ]
+    }
+  },
+  "modal": {
+    "title": "Çözüm Önerileri",
+    "close": "Kapat"
+  },
+  "footer": {
+    "title": "ParsSpeed",
+    "description": "Açık kaynaklı ve ücretsiz internet hız testi aracı. Bağlantınızın gerçek performansını ölçer, oyun, yayın ve genel kullanım için uygunluğunu değerlendirir."
+  },
+  "errors": {
+    "testFailed": "Test sırasında bir hata oluştu",
+    "notFound": "Test bulunamadı",
+    "loadFailed": "Test sonucu yüklenirken hata oluştu",
+    "required": "Gerekli elementler bulunamadı"
+  }
+}

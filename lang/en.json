@@ -1,0 +1,199 @@
+{
+  "app": {
+    "title": "ParsSpeed - Internet Speed Test",
+    "logo": "ParsSpeed"
+  },
+  "header": {
+    "ip": "IP",
+    "isp": "ISP",
+    "location": "LOCATION",
+    "server": "SERVER",
+    "show": "Show",
+    "hide": "Hide",
+    "retest": "Test Again"
+  },
+  "start": {
+    "title": "Test Your Internet Speed",
+    "subtitle": "Measure your connection speed and quality",
+    "button": "Start",
+    "testing": "Testing..."
+  },
+  "status": {
+    "starting": "Starting test...",
+    "ping": "Measuring latency...",
+    "downloadSingle": "Testing single-thread download speed...",
+    "downloadMulti": "Testing multi-thread download speed...",
+    "upload": "Testing upload speed...",
+    "jitter": "Measuring ping fluctuation...",
+    "bufferbloat": "Running bufferbloat test (this may take a moment)...",
+    "dns": "Measuring DNS lookup speed...",
+    "evaluating": "Evaluating usage scenarios...",
+    "complete": "✅ Test completed!",
+    "error": "❌ Error"
+  },
+  "results": {
+    "download": "DOWNLOAD",
+    "upload": "UPLOAD",
+    "ping": "PING",
+    "jitter": "JITTER",
+    "bufferbloat": "BUFFERBLOAT",
+    "dns": "DNS",
+    "mbps": "Mbps",
+    "ms": "ms",
+    "single": "Single",
+    "grade": "Grade",
+    "error": "Error"
+  },
+  "share": {
+    "button": "Share Speed Test",
+    "copied": "✓ Copied!",
+    "date": "test result from",
+    "newTest": "🚀 Test Your Own Speed"
+  },
+  "scenarios": {
+    "title": "Usage Suitability",
+    "gaming": "Online Gaming",
+    "streaming": "Live Streaming",
+    "general": "General Usage",
+    "suitable": "SUITABLE",
+    "notSuitable": "NOT SUITABLE",
+    "success": "Your connection is sufficient for this usage! You can enjoy a smooth experience.",
+    "helpButton": "Troubleshooting"
+  },
+  "issues": {
+    "pingHigh": "High latency",
+    "jitterHigh": "Ping fluctuation detected",
+    "bufferbloatHigh": "Latency increases under load",
+    "uploadLow": "Low upload speed",
+    "downloadLow": "Low download speed"
+  },
+  "solutions": {
+    "pingHigh": {
+      "title": "High Latency (Ping) Issue",
+      "items": [
+        {
+          "title": "Use Wired Connection Instead of Wi-Fi",
+          "description": "Wi-Fi signal can increase latency. Use an Ethernet cable for more stable and lower ping."
+        },
+        {
+          "title": "Restart Your Modem/Router",
+          "description": "Turn off your modem and router, wait 30 seconds, and turn them back on. This simple step often fixes ping issues."
+        },
+        {
+          "title": "Change DNS Servers",
+          "description": "Use Cloudflare (1.1.1.1) or Google DNS (8.8.8.8) instead of default DNS servers."
+        },
+        {
+          "title": "Close Background Applications",
+          "description": "Torrent, cloud sync, or large file downloads can increase ping. Close them."
+        },
+        {
+          "title": "Choose Server Closest to You",
+          "description": "When gaming, select the server closest to you. If you're in Europe, choose European servers."
+        }
+      ]
+    },
+    "jitterHigh": {
+      "title": "Ping Fluctuation (Jitter) Issue",
+      "items": [
+        {
+          "title": "Optimize Network Traffic",
+          "description": "If too many devices are using internet simultaneously, enable QoS (Quality of Service) settings on your router."
+        },
+        {
+          "title": "Change Wi-Fi Channel",
+          "description": "If you're using the same Wi-Fi channel as neighbors, there may be interference. Select a different channel in router settings."
+        },
+        {
+          "title": "Update Router Firmware",
+          "description": "Old firmware can cause performance issues. Download the latest version from router manufacturer's website."
+        },
+        {
+          "title": "Move Devices Closer to Router",
+          "description": "Low Wi-Fi signal strength causes ping fluctuation. Move device closer to router or use Wi-Fi extender."
+        }
+      ]
+    },
+    "bufferbloatHigh": {
+      "title": "Bufferbloat (Latency Under Load) Issue",
+      "items": [
+        {
+          "title": "Enable SQM (Smart Queue Management)",
+          "description": "Enable SQM feature on OpenWrt or similar router firmware. This significantly reduces bufferbloat."
+        },
+        {
+          "title": "Set Bandwidth Limits",
+          "description": "Control bufferbloat by setting bandwidth limiting in router settings."
+        },
+        {
+          "title": "Upgrade Router Hardware",
+          "description": "Old routers can create bufferbloat at high speeds. Consider investing in a modern, powerful router."
+        },
+        {
+          "title": "Try Different Port",
+          "description": "Try a different LAN port on router. Sometimes there are performance differences between ports."
+        }
+      ]
+    },
+    "uploadLow": {
+      "title": "Low Upload Speed Issue",
+      "items": [
+        {
+          "title": "Check Your Upload Speed Package",
+          "description": "Upload speed is usually lower than download in internet packages. Check your package's upload limit."
+        },
+        {
+          "title": "Close Apps Uploading in Background",
+          "description": "Cloud backup, photo sync apps consume upload bandwidth."
+        },
+        {
+          "title": "Configure Router QoS Settings",
+          "description": "Prioritize upload traffic in QoS settings on your router."
+        },
+        {
+          "title": "Try Different DNS Server",
+          "description": "DNS issues can sometimes affect upload speed. Try Cloudflare or Google DNS."
+        }
+      ]
+    },
+    "downloadLow": {
+      "title": "Low Download Speed Issue",
+      "items": [
+        {
+          "title": "Check Your Package Speed",
+          "description": "Check your package's speed limit. Is your ISP providing the promised speed?"
+        },
+        {
+          "title": "Restart Your Modem/Router",
+          "description": "Modem/router that stays on for long periods can lose performance. Restart regularly."
+        },
+        {
+          "title": "Use Wired Connection",
+          "description": "Use Ethernet cable instead of Wi-Fi for maximum speed."
+        },
+        {
+          "title": "Test at Different Times",
+          "description": "Internet usage is heavy in evening hours, so speed may drop. Test at different times."
+        },
+        {
+          "title": "Check Antivirus/Scanning Software",
+          "description": "Antivirus or scanning software running in background can slow down internet speed."
+        }
+      ]
+    }
+  },
+  "modal": {
+    "title": "Troubleshooting Tips",
+    "close": "Close"
+  },
+  "footer": {
+    "title": "ParsSpeed",
+    "description": "Open source and free internet speed test tool. Measures your connection's real performance and evaluates suitability for gaming, streaming, and general usage."
+  },
+  "errors": {
+    "testFailed": "An error occurred during the test",
+    "notFound": "Test not found",
+    "loadFailed": "Failed to load test result",
+    "required": "Required elements not found"
+  }
+}
